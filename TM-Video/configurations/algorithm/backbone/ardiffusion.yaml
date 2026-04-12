@@ -1,0 +1,26 @@
+name: ardiffusion
+variant: full
+pos_emb_type: rope_3d
+patch_size: 1
+hidden_size: 384 # AR hidden size
+depth: 12
+num_heads: 6
+mlp_ratio: 4.0
+use_gradient_checkpointing: False
+
+# MLP Diffusion Head Config
+ar_model: dtm
+diff_head: mlp # mlp, dit
+diffloss_w: 384  # Diffusion hidden ch
+diffloss_d: 6
+num_sampling_steps: 8 # Iteration of flow head
+latent_size: 384 # AR latent ch
+zero_init: False
+
+# DiT Head config 
+dit_pos_emb_type: learned_1d
+dit_hidden_size: 576
+dit_depth: 4
+dit_num_heads: 6
+dit_mlp_ratio: 2.0
+dit_zero_init: True

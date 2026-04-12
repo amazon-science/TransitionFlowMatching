@@ -1,0 +1,9 @@
+algorithm:
+  backbone:
+    depth: 26
+    hidden_size: 1152
+    num_heads: 16
+
+    diffloss_w: 512
+    diffloss_d: 6
+    latent_size: 512
