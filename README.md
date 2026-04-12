@@ -97,8 +97,6 @@ The codebase largely depends on the previous work [MAR](https://github.com/LTH14
 For video generation, the repo is using [Boyuan Chen](https://boyuan.space/)'s research template [repo](https://github.com/buoyancy99/research-template). By its license, we just ask you to keep the above sentence and links in `README.md` and the `LICENSE` file to credit the author. 
 
 
-
-
 ### Citations
 If you find this repository useful, please consider citing us. 
 
@@ -127,3 +125,11 @@ If you find this repository useful, please consider citing us.
   url={https://arxiv.org/abs/2502.06764}, 
 }
 ```
+
+## Security
+
+See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
+
+## License
+
+This project is licensed under the Apache-2.0 License.
